@@ -1,0 +1,297 @@
+  :root{
+    --bg: #f3ecdd;
+    --panel: #ffffff;
+    --ink: #221b14;
+    --ink-soft: #5b5244;
+    --line: #e4d9c3;
+    --navy: #22303f;
+    --amber: #e2984f;
+    --sage: #7c8b6c;
+    --bar-track: #ece2cc;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #15120d;
+      --panel: #211b14;
+      --ink: #efe6d4;
+      --ink-soft: #b9ae99;
+      --line: #3a3024;
+      --navy: #e7dcc5;
+      --amber: #ff8000;
+      --sage: #9bad87;
+      --bar-track: #332a1d;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #15120d;
+    --panel: #211b14;
+    --ink: #efe6d4;
+    --ink-soft: #b9ae99;
+    --line: #3a3024;
+    --navy: #e7dcc5;
+    --amber: #e2984f;
+    --sage: #9bad87;
+    --bar-track: #332a1d;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-padding-top:env(safe-area-inset-top,0px);}
+  body{
+  margin:0;
+  background-image: url('cat-paws-on-black-background-260nw-1592687155.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color:var(--ink);
+  font-family:'Inter',sans-serif;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:calc(env(safe-area-inset-bottom,0px) + 40px);
+  line-height:1.5;
+}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 18px;}
+  .card{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:4px;
+    overflow:hidden;
+  }
+  .cover{
+    height:96px;
+    background:
+      repeating-linear-gradient(135deg, var(--navy) 0px, var(--navy) 2px, transparent 2px, transparent 14px),
+      var(--amber);
+    opacity:0.92;
+  }
+  .identity{
+    padding:0 28px 24px;
+    position:relative;
+  }
+  .avatar{
+    width:104px;height:104px;
+    margin-top:-52px;
+    border-radius:50%;
+    background:var(--panel);
+    border:4px solid var(--panel);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .avatar svg{width:88%;height:88%;}
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:700;
+    font-size:2.5rem;
+    margin:16px 0 2px;
+    letter-spacing:-0.01em;
+  }
+  .headline{
+    font-size:1.02rem;
+    color:var(--ink-soft);
+    margin:0 0 10px;
+    max-width:48ch;
+  }
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:4px 14px;
+    font-size:0.86rem;
+    color:var(--ink-soft);
+  }
+  .actions{
+    display:flex;gap:10px;margin-top:18px;
+  }
+  .btn{
+    border:none;border-radius:20px;
+    padding:9px 20px;
+    font-family:inherit;font-weight:600;font-size:0.88rem;
+    cursor:pointer;
+  }
+  .btn.primary{background:var(--amber);color:#fff;}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);}
+  section{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:22px 28px;
+    margin-top:14px;
+  }
+  section h2{
+    font-family:'Fraunces',serif;
+    font-size:1.14rem;
+    font-weight:600;
+    margin:0 0 14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .about p{margin:0;color:var(--ink-soft);font-size:0.97rem;max-width:58ch;}
+  .job{
+    display:flex;gap:14px;
+    padding:14px 0;
+  }
+  .job + .job{border-top:1px solid var(--line);}
+  .job-badge{
+    width:40px;height:40px;flex:none;
+    border-radius:8px;
+    background:var(--bar-track);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.2rem;
+  }
+  .job-title{font-weight:600;font-size:0.98rem;margin:0;}
+  .job-sub{color:var(--ink-soft);font-size:0.85rem;margin:2px 0 6px;}
+  .job-desc{color:var(--ink-soft);font-size:0.9rem;margin:0;max-width:52ch;}
+  .skill{margin-bottom:16px;}
+  .skill:last-child{margin-bottom:0;}
+  .skill-top{
+    display:flex;justify-content:space-between;
+    font-size:0.92rem;font-weight:500;margin-bottom:6px;
+  }
+  .skill-top span:last-child{color:var(--ink-soft);font-weight:400;font-size:0.84rem;}
+  .bar-track{
+    height:8px;border-radius:4px;
+    background:var(--bar-track);
+    overflow:hidden;
+  }
+  .bar-fill{
+    height:100%;border-radius:4px;
+    background:var(--sage);
+    width:0;
+    transition:width 1.1s cubic-bezier(.3,.8,.4,1);
+  }
+  .endorse{
+    display:flex;align-items:center;gap:12px;
+    font-size:0.9rem;color:var(--ink-soft);
+  }
+  .endorse strong{color:var(--ink);}
+  footer{
+    text-align:center;font-size:0.78rem;color:var(--ink-soft);
+    margin-top:22px;
+  }
+.navlogo{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.out{
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+}
+.navbar{
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+.innernav{
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 20px;
+  gap: 16px;
+}
+.navleft{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+  color: #efe6d4;
+  font-family:'Fraunces',serif;
+}
+.navlogo{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.out{
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
+}
+.avatar img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+.playbutton {
+  border: none;
+  border-radius: 20px;
+  padding: 9px 22px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: var(--amber);
+  color: #fff;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.playbutton:hover {
+  opacity: 0.9;
+}
+.contactinfo {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 0.92rem;
+}
+
+.contactinfo + .contactinfo {
+  border-top: 1px solid var(--line);
+}
+
+.contactinfoname {
+  color: var(--ink-soft);
+}
+
+.contactinfovalue {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.contactsend {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.contactsend input,
+.contactsend textarea {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  background: var(--bg);
+  color: var(--ink);
+  resize: none;
+}
+
+.contactsend input:focus,
+.contactsend textarea:focus {
+  outline: none;
+  border-color: var(--amber);
+}
+.video{
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.video iframe{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
